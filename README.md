@@ -2,10 +2,29 @@
 <p><strong>Electrical &amp; Electronics Engineering Learning Portfolio | Anesu Kupeta | Aditya University</strong></p>
 <p>This project is part of my hands-on learning journey as an Electrical and Electronics Engineering student. It demonstrates an automatic, height-based conveyor sorting system using PLC programming, industrial communication and HMI development.</p>
 <p>I integrated CODESYS, a virtual PLC, Factory I/O and a custom HMI to implement, monitor and test the sorting process in a simulated industrial environment.</p>
-![CODESYS](https://img.shields.io/badge/CODESYS-V3.5%20SP22-24364B?style=flat-square)
-![PLC](https://img.shields.io/badge/IEC%2061131--3-LD%20%26%20ST-2463A2?style=flat-square)
-![Modbus](https://img.shields.io/badge/Modbus-TCP%2FIP-16803D?style=flat-square)
-![Factory IO](https://img.shields.io/badge/Factory%20I%2FO-Simulation-64748B?style=flat-square)
+<h2>Project Demonstration</h2>
+
+<h3>Real-Time HMI Dashboard</h3>
+
+<img src="screenshots/HMI_Dashboard.webp" alt="Working HMI Dashboard" width="100%">
+
+<h3>Factory I/O Simulation</h3>
+
+<img src="screenshots/Factory_IO_Simulation.png" alt="Conveyor Sorting Simulation" width="100%">
+
+<details>
+<summary>View PLC programming and Modbus communication screenshots</summary>
+
+<h3>PLC System Control</h3>
+<img src="screenshots/PLC_System_Control.webp" width="100%">
+
+<h3>Ladder Logic</h3>
+<img src="screenshots/Ladder_Logic.webp" width="100%">
+
+<h3>Modbus TCP/IP Communication</h3>
+<img src="screenshots/Modbus_IO_Mapping.webp" width="100%">
+
+</details>
 
 ## 1. Project objectives
 
